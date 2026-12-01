@@ -3,7 +3,7 @@
 ## 📌 Project Overview
 This project presents an end-to-end data analysis of a messy, global e-commerce dataset. The goal was to take raw, unstructured data, perform rigorous data cleaning, extract meaningful business insights, and build an interactive Tableau dashboard to aid executive decision-making.
 
-🔗 **[View the Interactive Dashboard on Tableau Public](https://public.tableau.com:9443/views/GlobalSalesDashboard_17961527380940/Dashboard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+🔗 **[View the Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/elena.sengul/viz/GlobalSalesDashboard_17961527380940/Dashboard)**
 
 ---
 
@@ -57,3 +57,4 @@ Based on the cleaned data and Tableau dashboard, here are the major findings:
 *   `returns.csv`: The cleaned dataset containing only returns and cancellations.
 *   `sales_project.duckdb`: The DuckDB database file containing all SQL queries, raw tables, and clean tables.
 *   `sales_project_documentation.docx`: Detailed documentation of the data cleaning process and exploratory data analysis (EDA).
+*  `Global-Sales-Dashboard.twbx`: The Tableau Packaged Workbook containing the interactive dashboard, calculated fields, and visualizations (can be opened directly in Tableau Desktop).
