@@ -3,7 +3,7 @@
 ## 📌 Project Overview
 This project presents an end-to-end data analysis of a messy, global e-commerce dataset. The goal was to take raw, unstructured data, perform rigorous data cleaning, extract meaningful business insights, and build an interactive Tableau dashboard to aid executive decision-making.
 
-🔗 **[View the Interactive Dashboard on Tableau Public](https://public.tableau.com/shared/M6DHPQJQB?:display_count=n&:origin=viz_share_link)**
+🔗 **[View the Interactive Dashboard on Tableau Public](https://public.tableau.com:9443/views/GlobalSalesDashboard_17961527380940/Dashboard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
 ---
 
@@ -40,15 +40,15 @@ The raw dataset contained several data quality issues that would have skewed the
 ## 💡 Key Business Insights
 Based on the cleaned data and Tableau dashboard, here are the major findings:
 
-*   **Revenue Concentration:** The business is highly reliant on **Electronics ($581.9M)** and **Home & Kitchen ($455.7M)**. Underperforming categories like Grocery ($72.7M) require a strategic review.
-*   **Declining Trend:** The overall monthly revenue trend shows a slight decline from 2024 to 2026. While seasonal peaks exist, their magnitude is shrinking year-over-year.
-*   **Operational Anomaly (Returns):** Return and cancellation rates are uniformly distributed across all product categories (~250-300 per category). This suggests a **systemic operational issue** (e.g., logistics delays, checkout friction) rather than product-specific quality problems.
-*   **Geographic Focus:** The US and UAE are the primary revenue drivers. The UAE shows disproportionately high revenue, warranting a check for large B2B clients or data anomalies.
+*   **Revenue Concentration:** The business is heavily reliant on Electronics (~$349K)** and **Home & Kitchen (~$257K). Together, these two categories drive the vast majority of the **$1.40M Total Net Revenue**. Underperforming categories like Grocery (~$40K) and Books (~$55K) require a strategic review to see if they are worth the operational effort.
+*   **Declining Trend:** The monthly revenue trend shows a volatile pattern with a slight overall decline from 2024 to 2026. While there are seasonal peaks (reaching up to $52K), the "valleys" are getting deeper (dropping to $36K–$38K), pulling the overall average trend line downward.
+*   **Operational Anomaly (Returns & Cancellations):** The overall Cancel & Return Rate is 18.4%. The stacked bar chart reveals a systemic operational issue: the rates are almost perfectly uniform across all product categories (ranging from ~16% to ~19%). This strongly suggests the problem is not product quality, but rather external factors like logistics delays, shipping friction, or a confusing checkout process.
+*   **Geographic Focus:** The US, UAE, and UK are the primary revenue drivers. The UAE shows disproportionately high revenue compared to its geographic size/expected volume, warranting a check for large B2B clients or localized marketing success.
 
 ---
 
 ## 📊 Dashboard Preview
-![Dashboard Preview](https://github.com/elenaisil/Global-Sales-Data-Analysis/blob/main/sales_dashboard.png)
+![Dashboard Preview](https://github.com/elenaisil/Global-Sales-Data-Analysis/blob/main/Sales-dashboard.png)
 
 ---
 
